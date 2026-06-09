@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Wallpapers",
+  "description": "A beautiful wallpaper app with auto daily schedule updates, favorite list, category filters, push notification simulation and offline caching support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
